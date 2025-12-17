@@ -1,0 +1,30 @@
+nav{
+padding: 10px 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap:  15px;
+}
+nav img{
+
+height:  40px;
+
+}
+nav a{
+
+    background-color:aqua;
+    padding:  8px;
+    color: black;
+    text-decoration: none;
+    font-family: 'Comic sans MS ';
+    border-radius: 10px;
+    transition: 0.5s;
+
+    
+}
+nav a:hover{
+
+background-color: rgb(255, 0, 0);
+color:orange;
+padding: 20px;
+}

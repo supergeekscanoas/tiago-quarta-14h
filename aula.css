@@ -1,0 +1,47 @@
+div{
+ background-color: #ff0000;
+ color:gold;
+border: 2px solid rgb(0, 255, 0);
+width: 50%;
+transition: 1s;
+}
+.a{
+text-align: center;
+font-size: 30px;
+border-radius: 20px;
+margin:20px;
+padding: 10px;
+background: #ff0000;
+background: linear-gradient(90deg, rgba(255, 0, 0, 1) 0%, rgba(255, 68, 0, 1) 23%, rgba(255, 21, 0, 1) 46%, rgba(255, 106, 0, 1) 73%, rgba(255, 174, 0, 1) 100%);
+box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+}
+.b{
+
+text-align: center;
+font-size: 30px;
+border-radius: 20px;
+margin: 20px;
+padding: 10px;
+background: #00ffae;
+background: linear-gradient(90deg, rgba(0, 255, 174, 1) 0%, rgba(0, 255, 204, 1) 23%, rgba(29, 249, 253, 1) 46%, rgba(0, 89, 255, 1) 100%);
+
+box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.tiago{
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+
+text-align: center;
+background-image: url(https://static.vecteezy.com/system/resources/thumbnails/035/158/342/small_2x/loop-background-neon-retro-wave-80s-style-video.jpg)
+text-align: center;
+font-size: 30px;
+border-radius: 20px;
+margin: 20px;
+padding: 10px;
+}
+div:hover{
+
+width: 70%;
+
+}
